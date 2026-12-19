@@ -1,5 +1,5 @@
 {
- "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
- "credit": "Yubin Kim (MIT Media Lab), December 2026",
- "note": "Found by stress-weighted drop-2 neighbor-record transfer from convex n=70 followed by normalized convex-hull trust-region SLP polish in double precision (129 minimal ties, new basin with 63/68 relocated vertices; +0.0347% over prior record); coordinates truncated toward zero to 30 decimals."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=68 (Yubin Kim (MIT Media Lab)).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search moved one point to a new grid location, then adjusted all points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }

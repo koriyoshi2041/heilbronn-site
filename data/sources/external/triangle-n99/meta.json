@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted order-type search with OpenAI Codex, seeded from triangle n=99 at tejstead/heilbronn-site@66c606c (Nathan Sudermann-Merx, refined by Ethan Hendren).",
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, triangle n=99 (Shuaizhi Cheng).",
   "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The orientations of triples (39, 89, 95) and (42, 86, 97) (zero-based) were reversed in sequence, with successive linear programming after each flip and high-precision refinement of the tight constraints before truncation to 30 decimal places."
+  "note": "The search moved one point to a new grid location, then adjusted all points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }
