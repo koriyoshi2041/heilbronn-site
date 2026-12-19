@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 2132933018938944312, trial 247488, projection parent=6c7c6d1892af target=26,49,55",
-  "credit": "Henri Roeck, December 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@4fc1b89bc4, square n=75 (Henri Roeck).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search obtained an intermediate 75-point arrangement by partial rebuilding (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1), searched a grid for a new position for one point and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
