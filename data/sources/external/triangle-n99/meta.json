@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, November 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, November 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero. Refined by Ethan Hendren, December 2026: exact refinement of this configuration (+0.4519 %), computational search with exact verification; coordinates truncated toward zero to 30 decimals; github.com/NERD-NEH007/heilbronn-discovery-lab."
+  "ref": "AI-assisted order-type search with OpenAI Codex, seeded from triangle n=99 at tejstead/heilbronn-site@66c606c (Nathan Sudermann-Merx, refined by Ethan Hendren).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The orientations of triples (39, 89, 95) and (42, 86, 97) (zero-based) were reversed in sequence, with successive linear programming after each flip and high-precision refinement of the tight constraints before truncation to 30 decimal places."
 }
