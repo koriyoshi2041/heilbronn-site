@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@22aa0ff2ca, circle n=95 (Nathan Sudermann-Merx, Ethan Hendren).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search replaced one point with 2 new points chosen jointly on a grid, explored nearby order types by perturbing tight triples and resumed the grid search from an intermediate configuration at n=96 to relocate one point. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
