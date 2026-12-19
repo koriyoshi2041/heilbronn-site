@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 40759, grid-insert donor=afbe7bda2771 grid=1103 margin=0.02 penalty=7 depth=10 point=97 site=(0.300090661831,-0.00271985494107) step=9 projection parent=59418126b4de target=4,41,75",
-  "credit": "Henri Roeck, December 2026",
-  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, square n=97 (Henri Roeck).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search moved one point to another grid site, resumed the grid search from an intermediate configuration at n=97 to relocate one point and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
