@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, triangle n=100 (Nathan Sudermann-Merx).",
+  "ref": "CPU search with OpenAI Codex. Seed from our triangle n=99 configuration at tejstead/heilbronn-site@d0724d7.",
   "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search moved one point to a new grid location, then adjusted all points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
+  "note": "A grid search found a site for an additional point in the triangle n=99 configuration. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }

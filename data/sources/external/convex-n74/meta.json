@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=73 (Ethan Hendren, Nathan Sudermann-Merx).",
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, circle n=73 (Ethan Hendren, Nathan Sudermann-Merx).",
   "credit": "Shuaizhi Cheng, December 2026",
-  "note": "A grid search found a site for an additional point in the convex n=73 configuration. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
+  "note": "The search transferred the circle n=73 configuration to the convex variant and found a site for an additional point on a grid. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }

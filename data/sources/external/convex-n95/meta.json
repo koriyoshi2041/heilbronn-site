@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=94 (Nathan Sudermann-Merx).",
+  "ref": "CPU search with OpenAI Codex. Seed from our new convex n=94 search, building on tejstead/heilbronn-site@fd53720.",
   "credit": "Shuaizhi Cheng, December 2026",
   "note": "A grid search found a site for an additional point in the convex n=94 configuration. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }

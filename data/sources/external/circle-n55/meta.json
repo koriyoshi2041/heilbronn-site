@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 6.466e-11; coordinates truncated toward zero to 30 decimals."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, circle n=53 (Nathan Sudermann-Merx, Junsik Back).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search started from the circle n=53 configuration and combined promising grid locations for two additional points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }
