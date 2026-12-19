@@ -1,5 +1,5 @@
 {
- "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
- "credit": "Yubin Kim (MIT Media Lab), December 2026",
- "note": "Found by exact Khachiyan Lowner-John minimum-area enclosing ellipse affine transfer from our new convex n=70 configuration into the unit disk followed by boundary-angle parameterized trust-region SLP polish (converging to exact D1 mirror symmetry with 132 minimal ties in 66 congruence classes, surpassing the prior C14 record by +0.5843%); coordinates truncated toward zero to 30 decimals."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@03545ab84b, circle n=72 (Shuaizhi Cheng).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search obtained an intermediate circle configuration at n=69 by partial rebuilding (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and changes of order type, added 1 point using a grid and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
