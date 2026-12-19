@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted computational search by PCVP, December 2026; outer-point seeds from Tommy's PR #527 (n=68 and n=69), originally derived from Nathan Sudermann-Merx's n=72 configuration.",
-  "credit": "PCVP, December 2026",
-  "note": "Rebuilt eight interior points using grid-based sign-cell enumeration, linear programming and randomized combinatorial selection, then optimized all 136 coordinates by sequential linear programming. The new arrangement was recovered from two distinct seeds; all 50,116 triangles and disk constraints were independently verified exactly. Improves PR #527 by 1.4177474%."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@da0d5c8d6b, circle n=70 (Shuaizhi Cheng).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search selected points for removal based on area deficits, rebuilt the configuration to reach 68 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
