@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search, seeded from the circle n=96 entry by Nathan Sudermann-Merx; coordinates truncated toward zero to 30 decimals. Refined by Ethan Hendren, December 2026: exact refinements of this configuration (+0.1814 %, then +0.0748 %), computational search with exact verification; coordinates truncated toward zero to 30 decimals; github.com/NERD-NEH007/heilbronn-discovery-lab. Refined by Ethan Hendren, December 2026: exact refinement of this configuration (+0.2811 %), computational search with exact verification; coordinates truncated toward zero to 30 decimals; github.com/NERD-NEH007/heilbronn-discovery-lab. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 8.604e-13; coordinates truncated toward zero to 30 decimals."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, circle n=95 (Nathan Sudermann-Merx, Ethan Hendren).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search started from the circle n=95 configuration and combined promising grid locations for three additional points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
 }
