@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search, seeded from the convex n=78 entry by Nathan Sudermann-Merx; coordinates truncated toward zero to 30 decimals. Refined by Ethan Hendren, December 2026: exact refinements of this configuration (+0.1637 %, then +0.1758 %), computational search with exact verification; coordinates truncated toward zero to 30 decimals; github.com/NERD-NEH007/heilbronn-discovery-lab."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@5be4d682e5, convex n=78 (Nathan Sudermann-Merx).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search removed one point and placed two new points on a grid and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
