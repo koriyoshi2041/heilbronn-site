@@ -1,5 +1,5 @@
 {
-  "ref": "Nathan Sudermann-Merx search campaign, November 2026; coordinates refined by Juan Luis Linares (S1N TK-2231), December 2026.",
-  "credit": "Nathan Sudermann-Merx, November 2026",
-  "note": "Coordinates refined by Juan Luis Linares, December 2026. Starting from Nathan Sudermann-Merx's published arrangement, S1N perturbed pairs under exact diagonal reflection, optimized with sequential linear programming and polished with damped Gauss–Newton. The minimum area rises by about 7.0e-15, and the configuration now has exact diagonal reflection symmetry. The submitted coordinates keep 45 decimal places."
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@03545ab84b, square n=45 (Shuaizhi Cheng).",
+  "credit": "Shuaizhi Cheng, December 2026",
+  "note": "The search selected points for removal based on area deficits and rebuilt the configuration to reach 44 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1). Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
