@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=92 (Nathan Sudermann-Merx, Ethan Hendren).",
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@3447a7c054, circle n=89 (Nathan Sudermann-Merx).",
   "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search started from the convex n=92 configuration and combined promising grid locations for two additional points. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
+  "note": "The search used the seed to obtain an intermediate circle configuration at n=93 through grid moves and changes of order type, transferred it to the convex variant, removed one point and inserted two new points and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
 }
